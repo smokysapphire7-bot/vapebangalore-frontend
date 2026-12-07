@@ -856,7 +856,16 @@ export const products: Product[] = [
     badge: "TOBACCO",
     gradient: "linear-gradient(135deg, #0ea5e9 0%, #dc2626 100%)",
     image: "/img-compressed/american-spirit.jpg",
-    flavours: [  {
+    flavours: [  
+
+  { name: "Natural Blend", color: "#84cc16" }],
+    excerpt: "50g · 100% Additive-Free · Whole Leaf Tobacco · Pure",
+    longDescription: "Natural American Spirit is 100% additive-free whole leaf tobacco. No additives, no flavours — just pure, natural tobacco. Available for delivery in Bangalore.",
+    metaTitle: "Natural American Spirit Tobacco — Buy in Bangalore | 50g | VapeBangalore.com",
+    metaDescription: "Buy Natural American Spirit tobacco in Bangalore. 100% additive-free whole leaf tobacco. Discreet delivery. ₹1,199.",
+    specs: { "Weight": "50g", "Additives": "None", "Type": "Whole Leaf Tobacco" },
+  },
+  {
     slug: "caliburn-air",
     name: "Caliburn Air",
     brand: "Caliburn",
@@ -919,14 +928,7 @@ export const products: Product[] = [
     metaDescription: "Buy Caliburn G3 Lite KOKO in Bangalore. 750mAh, KOKO design, G3 coil. Now just ₹6,599. Fast delivery.",
     specs: { "Battery": "750mAh", "Pod": "2.5ml", "Form": "KOKO Compact", "Charging": "USB-C" },
   },
-  { name: "Natural Blend", color: "#84cc16" }],
-    excerpt: "50g · 100% Additive-Free · Whole Leaf Tobacco · Pure",
-    longDescription: "Natural American Spirit is 100% additive-free whole leaf tobacco. No additives, no flavours — just pure, natural tobacco. Available for delivery in Bangalore.",
-    metaTitle: "Natural American Spirit Tobacco — Buy in Bangalore | 50g | VapeBangalore.com",
-    metaDescription: "Buy Natural American Spirit tobacco in Bangalore. 100% additive-free whole leaf tobacco. Discreet delivery. ₹1,199.",
-    specs: { "Weight": "50g", "Additives": "None", "Type": "Whole Leaf Tobacco" },
-  },
-{
+  {
     slug: "caliburn-koko-gk3",
     name: "Caliburn KOKO GK3",
     brand: "Caliburn",
