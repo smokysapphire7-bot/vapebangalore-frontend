@@ -1,7 +1,7 @@
 export const SITE = {
   name: "VapeBangalore",
   url: "https://vapebangalore.com",
-  tagline: "Premium Vape Delivery Across India | 2-5 Days Courier",
+  tagline: "Premium Vape Delivery to All 28 States | 2-5 Days Courier",
   description: "Buy vapes in Bangalore with 30-45 min delivery. Elfbar, Lost Mary, Caliburn, ZYN, Nasty and more. 100% original products. Discreet delivery across 125+ areas. Order on WhatsApp.",
   phone: "+916282878843",
   email: "hello@vapebangalore.com",
@@ -60,7 +60,7 @@ export const WHATSAPP = {
 
 export const DELIVERY = {
   time: "2-5 days",
-  promise: "Secure courier delivery to Mysuru, Mangalore & all major Indian pin codes in 2-5 days",
+  promise: "Secure courier delivery to all 28 states, major IT hubs & all India pin codes in 2-5 days",
   lateNight: "Orders processed daily with tracking",
 };
 

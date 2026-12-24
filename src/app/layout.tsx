@@ -22,15 +22,15 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "VapeBangalore | Original Elfbar, Caliburn & ZYN | Delivery to Mysuru, Mangalore & All India",
+    default: "VapeBangalore | Original Elfbar, Caliburn & ZYN | Delivery to All Major Indian Cities",
     template: "%s | VapeBangalore",
   },
-  description: "Buy 100% Original Elfbar, IGET, Caliburn & Nicotine Pouches. Premium 2-5 day courier delivery to Mysuru, Mangalore, TN, KL & all major Indian pin codes. Trusted by professionals. No COD. Video Call verification.",
-  keywords: ["original elfbar india", "vape delivery mysuru", "vape mangalore", "vape hubli", "authentic caliburn kerala", "vape all india", "vape pin code delivery", "nicotine pouches tamil nadu", "premium vape courier", "vapebangalore"],
+  description: "100% Original Elfbar, IGET, Caliburn & Nicotine Pouches. Premium 2-5 day courier to Bangalore, Mysuru, Chennai, Kochi, Hyderabad, Mumbai, Delhi & all India pin codes. No COD. Video Call verification.",
+  keywords: ["vape delivery India", "vape all states", "vape Bangalore", "vape Mysuru", "vape Mangalore", "vape Hubli", "vape Chennai", "vape Coimbatore", "vape Madurai", "vape Kochi", "vape Trivandrum", "vape Kozhikode", "vape Hyderabad", "vape Visakhapatnam", "vape Mumbai", "vape Pune", "vape Nagpur", "vape Delhi", "vape Gurgaon", "vape Noida", "vape Kolkata", "vape Ahmedabad", "vape Surat", "vape Jaipur", "vape Lucknow", "vape Indore", "vape Bhopal", "original elfbar India", "authentic caliburn India", "vape pin code delivery", "vape courier India", "vapebangalore"],
   alternates: { canonical: SITE.url },
   openGraph: {
-    title: "VapeBangalore | Original Elfbar, Caliburn & ZYN | Delivery to Mysuru, Mangalore & All India",
-    description: "100% Original Elfbar, IGET, Caliburn & Nicotine Pouches. Premium courier delivery to Mysuru, Mangalore & all major Indian pin codes. No COD. Video Call verification.",
+    title: "VapeBangalore | Original Elfbar, Caliburn & ZYN | Delivery to All Major Indian Cities",
+    description: "100% Original Elfbar, IGET, Caliburn & Nicotine Pouches. Premium courier delivery to all 28 states, major IT hubs & all India pin codes. No COD. Video Call verification.",
     url: SITE.url,
     siteName: "VapeBangalore",
     locale: "en_IN",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "VapeBangalore | Premium Original Vape Delivery | Mysuru, Mangalore & All India",
-    description: "100% Original Elfbar, IGET, Caliburn & Nicotine Pouches. Premium courier delivery to Mysuru, Mangalore & all major Indian pin codes. No COD. Video Call verification.",
+    title: "VapeBangalore | Premium Original Vape Delivery | All 28 States & Pin Codes",
+    description: "100% Original Elfbar, IGET, Caliburn & Nicotine Pouches. Premium courier delivery to all 28 states, major IT hubs & all India pin codes. No COD. Video Call verification.",
   },
   robots: {
     index: true,
