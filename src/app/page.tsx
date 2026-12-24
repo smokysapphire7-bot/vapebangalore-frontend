@@ -7,7 +7,7 @@ import FloatingColumn from "@/components/home/FloatingColumn";
 import Halloween from "@/components/home/Halloween";
 
 export const metadata: Metadata = {
-  title: "Original Elfbar, IGET, Caliburn & ZYN | Premium Delivery TN, KL & IT Cities | VapeBangalore",
+  title: "Original Elfbar, IGET, Caliburn & ZYN | Delivery to Mysuru, Mangalore & All India | VapeBangalore",
   description: `#1 Vape Delivery in Bangalore. Elfbar Raya D1, Lost Mary MT35000, Caliburn G4, ZYN Cool Mint, Nasty, IGET & more. 30 min delivery across ${LOCATION_COUNT}+ areas. 100% original products.  available. Order on WhatsApp now.`,
   alternates: { canonical: SITE.url },
 };
@@ -25,7 +25,7 @@ export default function HomePage() {
 
           <div style={{ display: "inline-flex", alignItems: "center", gap: "5px", background: "rgba(200,16,46,0.12)", border: "1px solid rgba(200,16,46,0.2)", borderRadius: "100px", padding: "3px 12px", marginBottom: "16px" }}>
             <span style={{ width: "5px", height: "5px", borderRadius: "50%", background: "var(--orange)", display: "inline-block" }} />
-            <span style={{ fontSize: "9px", fontWeight: 700, color: "var(--orange)", letterSpacing: "0.1em", textTransform: "uppercase" }}>Premium Courier Delivery · TN · KL · IT Corridors</span>
+            <span style={{ fontSize: "9px", fontWeight: 700, color: "var(--orange)", letterSpacing: "0.1em", textTransform: "uppercase" }}>Premium Courier · Mysuru · Mangalore · All India Pin Codes</span>
           </div>
 
           <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: "8px" }}>
