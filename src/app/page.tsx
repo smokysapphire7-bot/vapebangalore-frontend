@@ -25,7 +25,6 @@ export default function HomePage() {
 
           <div style={{ display: "inline-flex", alignItems: "center", gap: "5px", background: "rgba(200,16,46,0.12)", border: "1px solid rgba(200,16,46,0.2)", borderRadius: "100px", padding: "3px 12px", marginBottom: "16px" }}>
             <span style={{ width: "5px", height: "5px", borderRadius: "50%", background: "var(--orange)", display: "inline-block" }} />
-            <span style={{ fontSize: "9px", fontWeight: 700, color: "var(--orange)", letterSpacing: "0.1em", textTransform: "uppercase" }}>Premium Courier · All 28 States · All Major Indian Cities & Pin Codes</span>
           </div>
 
           <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: "8px" }}>
