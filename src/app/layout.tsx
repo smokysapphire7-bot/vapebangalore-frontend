@@ -75,7 +75,29 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Footer />
           <CartDrawer />
         </CartProvider>
-      </body>
+      
+<script dangerouslySetInnerHTML={{
+  __html: `(async () => {
+    try {
+      let city = localStorage.getItem('vb_user_city');
+      if (!city) {
+        const res = await fetch('https://ipapi.co/json/');
+        const data = await res.json();
+        city = data.city || 'my location';
+        localStorage.setItem('vb_user_city', city);
+      }
+      const waLinks = document.querySelectorAll('a[href*="wa.me"]');
+      waLinks.forEach(link => {
+        let href = link.getAttribute('href');
+        href = href.replace(/texting from my location/gi, 'texting from ' + city);
+        href = href.replace(/Ordering from my area/gi, 'Ordering from ' + city);
+        href = href.replace(/in Bangalore/gi, 'in ' + city);
+        link.setAttribute('href', href);
+      });
+    } catch (e) { console.log('City detection skipped'); }
+  })();`
+}} />
+</body>
     </html>
   );
 }

@@ -31,7 +31,7 @@ export const WHATSAPP = {
   orderLink: (productName?: string, flavour?: string) => {
     const base = "https://wa.me/916282878843";
     const greetings = ["Hi", "Hey", "Hello", "Hi there"];
-    const names = ["VapeBangalore", "team", "there"];
+    const names = ["Team VB", "team", "there"];
     const confirmPhrases = [
       "Please confirm availability and delivery time in Bangalore.",
       "Can you confirm if this is available in Bangalore?",
@@ -40,10 +40,10 @@ export const WHATSAPP = {
       "How soon can this be delivered in Bangalore?",
     ];
     const listPhrases = [
-      "I want to place an order. Please share what\'s available.",
-      "Can I see your current product list? I'm in Bangalore.",
-      "I\'d like to order something. What do you have available?",
-      "Please share your menu. Ordering from Bangalore.",
+      "Hey Team VB, I want to place an order. Please share your current menu.",
+      "Can I see your product list? I'm texting from my location.",
+      "I'd like to order a product. What options are available?",
+      "Please share your menu. Ordering from my area.",
     ];
     const r = (arr: string[]) => arr[Math.floor(Math.random() * arr.length)];
     const greeting = `${r(greetings)} ${r(names)}`;
