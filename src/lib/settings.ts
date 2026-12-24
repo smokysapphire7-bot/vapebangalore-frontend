@@ -1,7 +1,7 @@
 export const SITE = {
   name: "VapeBangalore",
   url: "https://vapebangalore.com",
-  tagline: "Your city. Your vape. 30 mins.",
+  tagline: "Premium Vape Delivery for IT & Metro Cities | 2-5 Days",
   description: "Buy vapes in Bangalore with 30-45 min delivery. Elfbar, Lost Mary, Caliburn, ZYN, Nasty and more. 100% original products. Discreet delivery across 125+ areas. Order on WhatsApp.",
   phone: "+916282878843",
   email: "hello@vapebangalore.com",
@@ -59,9 +59,9 @@ export const WHATSAPP = {
 };
 
 export const DELIVERY = {
-  time: "30-45 min",
-  promise: "30-45 minute delivery",
-  lateNight: "Late night delivery available",
+  time: "2-5 days",
+  promise: "Pan-India courier delivery in 2-5 days",
+  lateNight: "Orders processed daily with tracking",
 };
 
 export function isLateNight(): boolean {

@@ -22,15 +22,15 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Vape Delivery Bangalore — 30 Min | VapeBangalore.com",
+    default: "VapeBangalore | Original Elfbar, Caliburn & ZYN | Premium Delivery TN, KL & IT Cities",
     template: "%s | VapeBangalore",
   },
-  description: "Bangalore's #1 Vape Delivery Service. Get original disposable vapes, pod devices, and nicotine pouches delivered in 30-45 mins to BTM, HSR, Koramangala, Whitefield & 100+ areas. 100% Authentic. Order on WhatsApp now!",
-  keywords: ["vape delivery bangalore", "vapebangalore", "buy vape online bangalore", "vape home delivery bangalore", "disposable vape delivery bangalore", "elfbar bangalore", "lost mary bangalore", "caliburn bangalore", "zyn bangalore", "nicotine pouches bangalore", "vape shop near me bangalore"],
+  description: "Buy 100% Original Elfbar, IGET, Caliburn & Nicotine Pouches. Premium 2-5 day courier delivery across Tamil Nadu, Kerala & major IT cities. Trusted by Doctors & MNC professionals. No COD. Video Call verification.",
+  keywords: ["original elfbar india", "authentic caliburn kerala", "vape delivery chennai OMR", "nicotine pouches tamil nadu", "vape for doctors", "MNC vape delivery", "IGET original India", "premium vape courier", "vapebangalore"],
   alternates: { canonical: SITE.url },
   openGraph: {
-    title: "Vape Delivery Bangalore — 30 Min | VapeBangalore.com",
-    description: "Bangalore's #1 Vape Delivery Service. 100% Authentic vapes delivered in 30-45 mins to 100+ areas.",
+    title: "VapeBangalore | Original Elfbar, Caliburn & ZYN | Premium Delivery TN, KL & IT Cities",
+    description: "100% Original Elfbar, IGET, Caliburn & Nicotine Pouches. Premium courier delivery to TN, KL & IT hubs. No COD. Video Call verification.",
     url: SITE.url,
     siteName: "VapeBangalore",
     locale: "en_IN",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vape Delivery Bangalore — 30 Min",
-    description: "Bangalore's #1 Vape Delivery Service. 100% Authentic vapes delivered in 30-45 mins.",
+    title: "VapeBangalore | Premium Original Vape Delivery | TN, KL & IT Cities",
+    description: "100% Original Elfbar, IGET, Caliburn & Nicotine Pouches. Premium courier delivery to TN, KL & IT hubs. No COD. Video Call verification.",
   },
   robots: {
     index: true,

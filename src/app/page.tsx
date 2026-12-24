@@ -7,7 +7,7 @@ import FloatingColumn from "@/components/home/FloatingColumn";
 import Halloween from "@/components/home/Halloween";
 
 export const metadata: Metadata = {
-  title: "Vapes in Bangalore — Buy Elfbar, Lost Mary, ZYN | 30 Min Delivery | VapeBangalore.com",
+  title: "Original Elfbar, IGET, Caliburn & ZYN | Premium Delivery TN, KL & IT Cities | VapeBangalore",
   description: `#1 Vape Delivery in Bangalore. Elfbar Raya D1, Lost Mary MT35000, Caliburn G4, ZYN Cool Mint, Nasty, IGET & more. 30 min delivery across ${LOCATION_COUNT}+ areas. 100% original products.  available. Order on WhatsApp now.`,
   alternates: { canonical: SITE.url },
 };
@@ -25,7 +25,7 @@ export default function HomePage() {
 
           <div style={{ display: "inline-flex", alignItems: "center", gap: "5px", background: "rgba(200,16,46,0.12)", border: "1px solid rgba(200,16,46,0.2)", borderRadius: "100px", padding: "3px 12px", marginBottom: "16px" }}>
             <span style={{ width: "5px", height: "5px", borderRadius: "50%", background: "var(--orange)", display: "inline-block" }} />
-            <span style={{ fontSize: "9px", fontWeight: 700, color: "var(--orange)", letterSpacing: "0.1em", textTransform: "uppercase" }}>Delivering Now · Bangalore</span>
+            <span style={{ fontSize: "9px", fontWeight: 700, color: "var(--orange)", letterSpacing: "0.1em", textTransform: "uppercase" }}>Premium Courier Delivery · TN · KL · IT Corridors</span>
           </div>
 
           <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: "8px" }}>
@@ -33,7 +33,7 @@ export default function HomePage() {
               <h1 style={{ fontFamily: "var(--font-bebas)", lineHeight: 0.88, letterSpacing: "0.02em", marginBottom: "12px" }}>
                 <span style={{ fontSize: "clamp(56px,14vw,80px)", color: "var(--white)", display: "block" }}>VAPES</span>
                 <span style={{ fontSize: "clamp(56px,14vw,80px)", color: "rgba(255,255,255,0.18)", display: "block" }}>IN</span>
-                <span style={{ fontSize: "clamp(56px,14vw,80px)", color: "var(--orange)", display: "block" }}>BANGALORE.</span>
+                <span style={{ fontSize: "clamp(56px,14vw,80px)", color: "var(--orange)", display: "block" }}>PREMIUM.</span>
               </h1>
               <p style={{ fontSize: "11px", color: "rgba(255,255,255,0.38)", lineHeight: 1.65 }}>
                 Elfbar, Lost Mary, ZYN &amp; more.<br />100% original.
@@ -92,7 +92,7 @@ export default function HomePage() {
               "⚡ 30-45 Min Delivery",
               "✅ 100% Original Products",
               "📦 Discreet Packaging",
-              `🗺️ ${LOCATION_COUNT}+ Areas in Bangalore`,
+              `🗺️ Trusted by Doctors, MNCs & IT Professionals`,
               
               "🌙 Late Night Available",
               "🛵 Express Dispatch",
@@ -100,7 +100,7 @@ export default function HomePage() {
               "⚡ 30-45 Min Delivery",
               "✅ 100% Original Products",
               "📦 Discreet Packaging",
-              `🗺️ ${LOCATION_COUNT}+ Areas in Bangalore`,
+              `🗺️ Trusted by Doctors, MNCs & IT Professionals`,
               
               "🌙 Late Night Available",
               "🛵 Express Dispatch",
